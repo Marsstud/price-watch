@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PriceWatch - Automated Price Monitor</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+    <div class="container">
+        <header>
+            <h1>PriceWatch <span>Dashboard</span></h1>
+            <div style="display: flex; gap: 10px;">
+                <button id="upgrade-btn" class="btn" style="background: #22c55e; color: white;">Upgrade to Pro</button>
+                <button id="logout-btn" class="btn" style="background: #64748b; color: white;">Logout</button>
+                <button id="add-product-btn" class="btn primary">+ Track New Product</button>
+            </div>
+        </header>
+
+        <main>
+            <div class="metrics">
+                <div class="card">
+                    <h3>Total Products</h3>
+                    <p id="total-count">0</p>
+                </div>
+                <div class="card">
+                    <h3>Last Update</h3>
+                    <p id="last-update">Just now</p>
+                </div>
+            </div>
+
+            <div class="table-container">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Product Name</th>
+                            <th>Current Price</th>
+                            <th>History</th>
+                            <th>Actions</th>
+                        </tr>
+                    </thead>
+                    <tbody id="product-list">
+                        <!-- Products will be inserted here -->
+                    </tbody>
+                </table>
+            </div>
+        </main>
+    </div>
+
+    <!-- Modal -->
+    <div id="modal" class="modal hidden">
+        <div class="modal-content">
+            <span class="close">&times;</span>
+            <h2>Track New Product</h2>
+            <form id="add-product-form">
+                <div class="form-group">
+                    <label for="url">Product URL</label>
+                    <input type="url" id="url" name="url" placeholder="https://amazon.com/..." required>
+                </div>
+                <div class="form-group">
+                    <label for="selector">Price Selector (CSS)</label>
+                    <input type="text" id="selector" name="selector" placeholder=".a-price-whole" required>
+                    <small>Right click price -> Inspect -> Copy Selector</small>
+                </div>
+                <button type="submit" class="btn primary">Start Tracking</button>
+            </form>
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+
+</html>

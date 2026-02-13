@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PriceWatch - Monitor Competitor Prices Automatically</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --primary: #2563eb;
+            --dark: #0f172a;
+            --light: #f8fafc;
+        }
+
+        body {
+            font-family: 'Inter', sans-serif;
+            margin: 0;
+            color: var(--dark);
+            line-height: 1.6;
+        }
+
+        .container {
+            max-width: 1100px;
+            margin: 0 auto;
+            padding: 0 2rem;
+        }
+
+        nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 1.5rem 0;
+        }
+
+        .logo {
+            font-weight: 800;
+            font-size: 1.5rem;
+            color: var(--primary);
+        }
+
+        .nav-links a {
+            text-decoration: none;
+            color: var(--dark);
+            margin-left: 2rem;
+            font-weight: 600;
+        }
+
+        .btn {
+            background: var(--primary);
+            color: white;
+            padding: 0.75rem 1.5rem;
+            border-radius: 6px;
+            text-decoration: none;
+            font-weight: 600;
+        }
+
+        .btn:hover {
+            opacity: 0.9;
+        }
+
+        .hero {
+            text-align: center;
+            padding: 5rem 0;
+            background: var(--light);
+        }
+
+        .hero h1 {
+            font-size: 3.5rem;
+            margin-bottom: 1rem;
+            letter-spacing: -0.02em;
+        }
+
+        .hero p {
+            font-size: 1.25rem;
+            color: #64748b;
+            max-width: 600px;
+            margin: 0 auto 2rem;
+        }
+
+        .features {
+            padding: 5rem 0;
+        }
+
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+        }
+
+        .feature-card {
+            padding: 2rem;
+            border-radius: 12px;
+            border: 1px solid #e2e8f0;
+            transition: transform 0.2s;
+        }
+
+        .feature-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 20px rgba(0, 0, 0, 0.05);
+        }
+
+        .pricing {
+            background: var(--dark);
+            color: white;
+            padding: 5rem 0;
+            text-align: center;
+        }
+
+        .price-card {
+            background: white;
+            color: var(--dark);
+            max-width: 400px;
+            margin: 0 auto;
+            padding: 3rem;
+            border-radius: 12px;
+        }
+
+        .price {
+            font-size: 3rem;
+            font-weight: 800;
+            color: var(--primary);
+            margin: 1rem 0;
+        }
+
+        footer {
+            text-align: center;
+            padding: 2rem;
+            color: #64748b;
+            font-size: 0.9rem;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="container">
+        <nav>
+            <div class="logo">PriceWatch</div>
+            <div class="nav-links">
+                <a href="#features">Features</a>
+                <a href="#pricing">Pricing</a>
+                <a href="/login.html">Login</a>
+                <a href="/login.html" class="btn">Get Started</a>
+            </div>
+        </nav>
+    </div>
+
+    <header class="hero">
+        <div class="container">
+            <h1>Stop Overpaying.<br>Start Tracking.</h1>
+            <p>Automatically monitor prices on any website. Get instant email alerts when prices drop. Save money and
+                outsmart the competition.</p>
+            <a href="/login.html" class="btn">Start Monitoring for Free</a>
+        </div>
+    </header>
+
+    <section id="features" class="container features">
+        <div class="grid">
+            <div class="feature-card">
+                <h3>⚡️ Instant Alerts</h3>
+                <p>Receive an email the second a price drops below your target.</p>
+            </div>
+            <div class="feature-card">
+                <h3>🌍 Works Anywhere</h3>
+                <p>Track products on Amazon, eBay, Shopify, or any custom store.</p>
+            </div>
+            <div class="feature-card">
+                <h3>📈 Price History</h3>
+                <p>View historical data to spot trends and perfect your buying timing.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="pricing" class="pricing">
+        <div class="container">
+            <h2>Simple, Transparent Pricing</h2>
+            <div class="price-card">
+                <h3>Pro Plan</h3>
+                <div class="price">$19<span style="font-size: 1rem; color: #64748b;">/mo</span></div>
+                <ul style="list-style: none; padding: 0; margin-bottom: 2rem; text-align: left;">
+                    <li>✅ Unlimited Products</li>
+                    <li>✅ 1-Hour Update Frequency</li>
+                    <li>✅ Email Support</li>
+                </ul>
+                <button onclick="window.location.href='/login.html'" class="btn"
+                    style="display: block; width: 100%; border: none; cursor: pointer;">Start 7-Day Free Trial</button>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        &copy; 2024 PriceWatch Inc. All rights reserved.
+    </footer>
+</body>
+
+</html>

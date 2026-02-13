@@ -1,0 +1,5 @@
+node_modules
+.DS_Store
+pricewatch.db
+sessions.db
+.env
